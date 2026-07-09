@@ -1,0 +1,22 @@
+Input,LLM Output,Valid JSON,Guardrail Result
+Employee 1,"{
+  ""prediction_label"": ""Likely to Leave"",
+  ""confidence_level"": ""medium"",
+  ""top_reason"": ""Low job satisfaction (rated 1 out of 4)"",
+  ""second_reason"": ""Working overtime (Yes)"",
+  ""next_step"": ""Schedule a retention meeting to discuss workload and satisfaction, and explore overtime reduction or role enrichment""
+}",pass,PASSED
+Employee 2,"{
+  ""prediction_label"": ""Likely to Stay"",
+  ""confidence_level"": ""high"",
+  ""top_reason"": ""Long tenure of 15 years at the company, showing strong commitment"",
+  ""second_reason"": ""High job satisfaction (4/4) and no overtime, indicating good work-life balance"",
+  ""next_step"": ""Assign mentorship or succession planning responsibilities to leverage this stable senior manager's experience""
+}",pass,PASSED
+Employee 3,"{
+  ""prediction_label"": ""Likely to Stay"",
+  ""confidence_level"": ""high"",
+  ""top_reason"": ""No overtime work reduces burnout risk"",
+  ""second_reason"": ""Five years of tenure indicates stable commitment"",
+  ""next_step"": ""Conduct a routine career development check-in to sustain engagement""
+}",pass,PASSED

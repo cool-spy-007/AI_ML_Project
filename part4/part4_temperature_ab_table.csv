@@ -1,0 +1,40 @@
+Input,Output @ temp=0,Output @ temp=0.7
+Employee 1,"{
+  ""prediction_label"": ""Likely to Leave"",
+  ""confidence_level"": ""medium"",
+  ""top_reason"": ""Low job satisfaction (rated 1 out of 4)"",
+  ""second_reason"": ""Working overtime (Yes)"",
+  ""next_step"": ""Schedule a retention meeting to discuss workload and satisfaction, and explore overtime reduction or role enrichment""
+}","{
+  ""prediction_label"": ""Likely to Leave"",
+  ""confidence_level"": ""medium"",
+  ""top_reason"": ""Extremely low job satisfaction (rated 1 out of 4)"",
+  ""second_reason"": ""Frequent overtime with poor work-life balance (rated 2 out of 4)"",
+  ""next_step"": ""Schedule a stay interview to discuss workload, overtime, and career growth opportunities""
+}"
+Employee 2,"{
+  ""prediction_label"": ""Likely to Stay"",
+  ""confidence_level"": ""high"",
+  ""top_reason"": ""Long tenure of 15 years at the company, showing strong commitment"",
+  ""second_reason"": ""High job satisfaction (4/4) and no overtime, indicating good work-life balance"",
+  ""next_step"": ""Assign mentorship or succession planning responsibilities to leverage this stable senior manager's experience""
+}","{
+  ""prediction_label"": ""Likely to Stay"",
+  ""confidence_level"": ""high"",
+  ""top_reason"": ""Long tenure of 15 years at the company indicates strong loyalty"",
+  ""second_reason"": ""High job satisfaction rating (4 out of 4)"",
+  ""next_step"": ""Recognize the employee's long service with a tenure award to reinforce retention""
+}"
+Employee 3,"{
+  ""prediction_label"": ""Likely to Stay"",
+  ""confidence_level"": ""high"",
+  ""top_reason"": ""No overtime work reduces burnout risk"",
+  ""second_reason"": ""Five years of tenure indicates stable commitment"",
+  ""next_step"": ""Conduct a routine career development check-in to sustain engagement""
+}","{
+  ""prediction_label"": ""Likely to Stay"",
+  ""confidence_level"": ""high"",
+  ""top_reason"": ""No overtime work, which strongly correlates with retention"",
+  ""second_reason"": ""Five-year stable tenure with the company"",
+  ""next_step"": ""Conduct a stay interview to align on career development""
+}"
